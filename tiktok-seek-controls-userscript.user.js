@@ -8,9 +8,9 @@
 // @match        https://www.tiktok.com/*
 // @icon         https://www.tiktok.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/tiktok-seek-controls-userscript
-// @supportURL   https://github.com/chirag127/tiktok-seek-controls-userscript/issues
-// @downloadURL  https://github.com/chirag127/tiktok-seek-controls-userscript/raw/main/tiktok-seek-controls-userscript.user.js
-// @updateURL    https://github.com/chirag127/tiktok-seek-controls-userscript/raw/main/tiktok-seek-controls-userscript.user.js
+// @supportURL  https://github.com/chirag127/tiktok-seek-controls-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @noframes
