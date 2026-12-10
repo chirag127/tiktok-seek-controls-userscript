@@ -16,4 +16,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - `flash` shows a fixed readout that fades after 900 ms.
 - A `MutationObserver` on the document re-applies the saved rate when the video is at 1x.
 - A fixed help button shows the key list on click.
-- `tiktok-seek-controls-userscript.user.js` is a byte-identical copy. [GUESS] kept for an older install URL.
+- `tiktok-seek-controls.user.js` is the only script file and the `@updateURL`/`@downloadURL` target. The old byte-identical copy `tiktok-seek-controls-userscript.user.js` was removed on 2026-12-10.

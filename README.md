@@ -1,4 +1,4 @@
-> Maintained in [chirag127/tiktok-seek-controls-userscript](https://github.com/chirag127/tiktok-seek-controls-userscript). [Install](https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+> Maintained in [chirag127/tiktok-seek-controls-userscript](https://github.com/chirag127/tiktok-seek-controls-userscript). [Install](https://raw.githubusercontent.com/chirag127/tiktok-seek-controls-userscript/main/tiktok-seek-controls.user.js) · [Catalog](https://userscripts.oriz.in/)
 
 # TikTok Seek Controls
 
@@ -47,7 +47,6 @@ It prints nothing and exits 0 when healthy. Live behavior needs a manual check o
 ## Project layout
 
 - `tiktok-seek-controls.user.js` - the userscript (the product).
-- `tiktok-seek-controls-userscript.user.js` - byte-identical copy.
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle.
 
